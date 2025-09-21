@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask",
+    "volume": "1L",
+    "color": "Blue",
+    "material": "Stainless Steel",
+    "price": 39.95,
+    "imgUrl": "https://example.com/images/hydroflask.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nalgene",
+    "volume": "750ml",
+    "color": "Green",
+    "material": "BPA-Free Plastic",
+    "price": 14.99,
+    "imgUrl": "https://example.com/images/nalgene.jpg"
+  },
+  {
+    "id": 3,
+    "name": "CamelBak",
+    "volume": "600ml",
+    "color": "Red",
+    "material": "Tritan Plastic",
+    "price": 19.99,
+    "imgUrl": "https://example.com/images/camelbak.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Contigo",
+    "volume": "500ml",
+    "color": "Black",
+    "material": "Stainless Steel",
+    "price": 24.99,
+    "imgUrl": "https://example.com/images/contigo.jpg"
+  },
+  {
+    "id": 5,
+    "name": "ThermoFlask",
+    "volume": "1.2L",
+    "color": "Silver",
+    "material": "Stainless Steel",
+    "price": 34.95,
+    "imgUrl": "https://example.com/images/thermoflask.jpg"
+  }
+]
